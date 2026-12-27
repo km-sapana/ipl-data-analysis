@@ -30,7 +30,7 @@ def main():
 
     (ROOT / "results").mkdir(exist_ok=True)
     for name, table in results.items():
-        table.to_csv(ROOT / "results" / f"{name}.csv", index=False)
+        table.to_csv(ROOT / "results" / f"{name}.csv", index=False, lineterminator="\n")
 
     charts = ROOT / "docs" / "charts"
     charts.mkdir(parents=True, exist_ok=True)
