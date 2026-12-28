@@ -14,8 +14,8 @@ loaded into SQLite and analysed with SQL.
 | Are teams scoring more? | Yes. The average first-innings score rose from 163 in 2008 to 196 in 2026, and most of the rise came from 2023 onwards | [scoring_by_season](sql/queries/scoring_by_season.sql) |
 | Where in the innings? | Powerplay scoring rose from 7.7 runs an over in 2008 to 10.1 in 2026 | [runs_by_phase](sql/queries/runs_by_phase.sql) |
 | Does winning the toss help? | Only a little: toss winners won 51.4% of matches. Teams that chose to field won 54.4%, teams that chose to bat 45.4% | [toss_by_decision](sql/queries/toss_by_decision.sql) |
-| Do captains prefer to chase? | More and more: 82% of toss winners fielded first in 2026, against 35% in 2010 | [toss_by_season](sql/queries/toss_by_season.sql) |
-| Where is chasing easiest? | Jaipur, where the team batting second won 66% of the time. Chennai and Pune are the only big grounds under 50% | [venue_chasing](sql/queries/venue_chasing.sql) |
+| Do captains prefer to chase? | Yes, in recent seasons: 82% of toss winners fielded first in 2026, against 35% in 2010. It hasn't risen every year (55% in 2020) | [toss_by_season](sql/queries/toss_by_season.sql) |
+| Where is chasing easiest? | Jaipur, where the team batting second won 66% of the time. Four of the 16 grounds with 25 or more matches are under 50%: Pune, Chennai, Brabourne and Ahmedabad | [venue_chasing](sql/queries/venue_chasing.sql) |
 | Which team wins most often? | Gujarat Titans (61% from 77 matches). Chennai Super Kings and Mumbai Indians have 5 titles each | [team_records](sql/queries/team_records.sql), [champions](sql/queries/champions.sql) |
 | Top run scorer and wicket taker? | Virat Kohli (9,336 runs) and Yuzvendra Chahal (233 wickets) | [top_batters](sql/queries/top_batters.sql), [top_bowlers](sql/queries/top_bowlers.sql) |
 
