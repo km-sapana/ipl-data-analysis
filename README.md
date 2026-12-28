@@ -1,6 +1,6 @@
 # IPL Data Analysis
 
-[![CI](https://github.com/sapana225/ipl-data-analysis/actions/workflows/ci.yml/badge.svg)](https://github.com/sapana225/ipl-data-analysis/actions/workflows/ci.yml)
+[![CI](https://github.com/km-sapana/ipl-data-analysis/actions/workflows/ci.yml/badge.svg)](https://github.com/km-sapana/ipl-data-analysis/actions/workflows/ci.yml)
 
 Every men's IPL match from 2008 to 2026 (1,243 matches, about 295,000 balls), cleaned with Python,
 loaded into SQLite and analysed with SQL.
@@ -55,7 +55,7 @@ slightly from official figures.
 Needs Python 3.12 or newer.
 
 ```bash
-git clone https://github.com/sapana225/ipl-data-analysis.git
+git clone https://github.com/km-sapana/ipl-data-analysis.git
 cd ipl-data-analysis
 python -m venv .venv
 .venv\Scripts\activate          # Mac or Linux: source .venv/bin/activate
